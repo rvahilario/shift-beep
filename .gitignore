@@ -12,6 +12,9 @@ obj/
 *.nupkg
 packages/
 
+# dotnet watch
+.hotreload
+
 # OS
 Thumbs.db
 .DS_Store
